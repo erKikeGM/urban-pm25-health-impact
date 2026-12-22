@@ -1,0 +1,30 @@
+Copyright (c) 2026 Enrique Gomicia-Murcia
+
+This repository is licensed for research and other noncommercial use.
+Commercial use is not permitted without the written permission of the
+copyright holder.
+
+- Software (source code, scripts, configuration, tests, container and build
+  files): PolyForm Noncommercial License 1.0.0.
+  Text: LICENSES/PolyForm-Noncommercial-1.0.0.md
+  https://polyformproject.org/licenses/noncommercial/1.0.0
+
+- Everything else produced by this project (documentation, generated study
+  reports, result files and figures):
+  Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+  Text: LICENSES/CC-BY-NC-4.0.txt
+  https://creativecommons.org/licenses/by-nc/4.0/
+
+Commercial use. A company or person who wants to use the software or the other
+material commercially needs a separate commercial license from the copyright
+holder, on terms agreed in writing. Contact: enrique.gomicia@alumnos.upm.es
+
+Required Notice: Copyright (c) 2026 Enrique Gomicia-Murcia
+(https://github.com/erKikeGM/DALY)
+
+Not covered by these licenses:
+
+- Third-party data. The repository redistributes none of the raw files of the
+  registered sources. Each remains under the terms of its provider, recorded in
+  data_registry/dataset_manifest_full.csv and in the provenance records.
+- The published article, which the journal distributes under its own license.

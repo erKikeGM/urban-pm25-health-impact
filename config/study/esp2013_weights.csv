@@ -1,0 +1,32 @@
+# European Standard Population 2013 (ESP2013), weights per 100,000 for the 20 age bands of the
+# Nomis NM_161_1 mortality tables (under 1 and 1-4 split, 85-89 and 90+ open band).
+# Source: Eurostat, "Revision of the European Standard Population: report of Eurostat's task
+# force", Methodologies and Working papers, 2013 edition (KS-RA-13-028, ISBN 978-92-79-31094-2,
+# DOI 10.2785/11470); also used by ONS for age-standardised mortality rates.
+# Verified 2026-10-15: all 20 weights and the total of 100,000 match Table 1 of the National
+# Records of Scotland Census 2022 page "Age standardisation" (Open Government Licence v3.0,
+# updated 8 October 2025; its percentages multiplied by 1,000). The weights were not read from
+# the Eurostat original: the report PDF was over the size cap and was not read directly, and
+# the ONS page was not reachable.
+# The weights sum to 100,000 (checked by src/study/rates.py at load time).
+age_band,weight
+under 1,1000
+1-4,4000
+5-9,5500
+10-14,5500
+15-19,5500
+20-24,6000
+25-29,6000
+30-34,6500
+35-39,7000
+40-44,7000
+45-49,7000
+50-54,7000
+55-59,6500
+60-64,6000
+65-69,5500
+70-74,5000
+75-79,4000
+80-84,2500
+85-89,1500
+90+,1000

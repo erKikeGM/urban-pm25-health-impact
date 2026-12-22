@@ -1,0 +1,29 @@
+# WHO Global Health Estimates standard loss function (remaining life expectancy, persons, years).
+# Source: WHO, "WHO methods and data sources for global burden of disease estimates 2000-2023",
+# Global Health Estimates Technical Paper WHO/HSD/DDA GHE/2026.3, September 2026, Table 2.1 "Standard loss
+# functions used in Global Burden of Disease studies and for WHO Global Health Estimates",
+# column "WHO GHE, Persons", printed page 8 (page 9 of the PDF), landed as
+# data/landing/global_who_ghe2023_daly_methods/ghe2023_daly_methods.pdf.
+# The PDF prints the 75-79 value as "17,19" (a decimal comma); it is 17.19.
+# Reviewed on 15 October 2026 against the PDF text, all 20 values agree.
+age_range,standard_life_expectancy
+neonatal,92.65
+postneonatal,92.21
+1-4,89.74
+5-9,85.25
+10-14,80.26
+15-19,75.27
+20-24,70.28
+25-29,65.31
+30-34,60.34
+35-39,55.38
+40-44,50.43
+45-49,45.51
+50-54,40.61
+55-59,35.74
+60-64,30.92
+65-69,26.21
+70-74,21.62
+75-79,17.19
+80-84,13.08
+85+,7.28

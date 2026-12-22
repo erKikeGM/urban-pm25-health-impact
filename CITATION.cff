@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the accompanying manuscript, ‘Separating citywide exposure level from spatial pattern in small-area estimates of PM2.5-attributable deaths and DALYs’."
+title: "Urban PM2.5 Health Impact: London study software"
+type: software
+authors:
+  - family-names: "Gomicia-Murcia"
+    given-names: "Enrique"
+    affiliation: "Universidad Politécnica de Madrid"
+  - family-names: "Bordel Sánchez"
+    given-names: "Borja"
+    affiliation: "Universidad Politécnica de Madrid"
+  - family-names: "Alcarria"
+    given-names: "Ramón"
+    affiliation: "Universidad Politécnica de Madrid"
+  - family-names: "Jara"
+    given-names: "Antonio J."
+    affiliation: "Libelium"
+repository-code: "https://github.com/erKikeGM/urban-pm25-health-impact"
+license: "PolyForm-Noncommercial-1.0.0"
+keywords:
+  - "health impact assessment"
+  - "PM2.5"
+  - "small-area estimation"
+  - "model evaluation"

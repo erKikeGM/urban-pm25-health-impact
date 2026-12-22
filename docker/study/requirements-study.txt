@@ -1,0 +1,18 @@
+# Direct dependencies of the DALY study environment (Python 3.11, linux/arm64).
+# Each pin is the newest release that was at least two weeks old on 2026-10-14
+# and has a cp311 manylinux aarch64 wheel (or is pure Python). The full
+# transitive set, with hashes, is in requirements-study.lock.txt; regenerate it
+# with `make study-lock` after changing this file.
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+xarray==2026.9.0
+netCDF4==1.7.4
+rasterio==1.4.4
+pyproj==3.7.2
+shapely==2.1.2
+geopandas==1.2.0
+pyogrio==0.13.0
+matplotlib==3.11.2
+openpyxl==3.1.5
+pytest==9.1.1

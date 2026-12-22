@@ -1,0 +1,20 @@
+{
+  "dataset_id": "cams_eac4_reanalysis",
+  "source_name": "CAMS global reanalysis EAC4",
+  "layer": "atmospheric_composition",
+  "source_url": "https://ads.atmosphere.copernicus.eu/datasets/cams-global-reanalysis-eac4",
+  "access_mode": "Atmosphere Data Store API/download",
+  "auth_required": "yes",
+  "primary_variables": "Reanalysis atmospheric composition; aerosols; NO2; O3; CO; meteorology",
+  "canonical_platform_entity": "AtmosphereObserved; AirQualityObserved",
+  "license_or_terms": "Copernicus terms; free data with registration",
+  "loader_status": "credentialed_api",
+  "local_landing_path": "data/raw/cams_eac4_reanalysis",
+  "poc_role": "Spatially complete retrospective exposure backfill",
+  "next_action": "Download monthly or hourly fields for pilot exposure windows",
+  "priority": "P0",
+  "acquisition_type": "planned",
+  "accessed_or_planned_utc": "2026-05-20T09:58:42Z",
+  "quality_caveats": "Copernicus terms; free data with registration",
+  "transformation_notes": "No analytic transformation recorded yet."
+}

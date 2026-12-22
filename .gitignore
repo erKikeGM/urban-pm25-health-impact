@@ -1,0 +1,11 @@
+data/landing/
+data/processed/
+data/raw/
+.env*
+*.env
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.log
+EMS-Paper/figures/
+EMS-Paper/submission/
